@@ -48,6 +48,21 @@ I enjoy learning new technologies, solving programming problems, and turning ide
 
 ---
 
+## 🧠 Concepts & Architecture
+
+- Object-Oriented Programming (OOP)
+- SOLID Principles
+- Design Patterns
+- Dependency Injection
+- MVC Architecture
+- RESTful API Design
+- Authentication & Authorization
+- Clean Architecture
+- Repository Pattern
+- DTOs & Middleware
+
+---
+
 ## 📚 Currently Learning
 
 - Advanced ASP.NET Core Development
