@@ -48,21 +48,6 @@ I enjoy learning new technologies, solving programming problems, and turning ide
 
 ---
 
-## 🧠 Concepts & Architecture
-
-- Object-Oriented Programming (OOP)
-- SOLID Principles
-- Design Patterns
-- Dependency Injection
-- MVC Architecture
-- RESTful API Design
-- Authentication & Authorization
-- Clean Architecture
-- Repository Pattern
-- DTOs & Middleware
-
----
-
 ## 📚 Currently Learning
 
 - Advanced ASP.NET Core Development
@@ -72,35 +57,6 @@ I enjoy learning new technologies, solving programming problems, and turning ide
 - ASP.NET Core Identity & JWT
 - Unit Testing with xUnit
 - Docker & Microsoft Azure
-
----
-
-## 🚀 Projects
-
-### SolarGuard
-**Smart Solar Panel Monitoring and Dust & Fault Detection System**
-
-A graduation project focused on monitoring solar panel performance, detecting dust and physical damage, and analyzing energy losses.
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Mohammed2004Ahmed&show_icons=true&theme=github_dark&hide_border=true" width="48%" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohammed2004Ahmed&layout=compact&theme=github_dark&hide_border=true" width="48%" />
-
-</div>
-
----
-
-## 🤝 Connect With Me
-
-- **GitHub:** [Mohammed2004Ahmed](https://github.com/Mohammed2004Ahmed)
-- **LinkedIn:** [Add your LinkedIn URL]
-- **Email:** [Add your email]
 
 ---
 
